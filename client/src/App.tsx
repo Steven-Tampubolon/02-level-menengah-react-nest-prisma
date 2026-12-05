@@ -1,0 +1,1 @@
+import {useEffect,useState} from "react"; type Task={id:number;title:string;status:string}; export default function App(){const [tasks,setTasks]=useState<Task[]>([]); useEffect(()=>{fetch("/api/tasks").then(r=>r.json()).then(d=>setTasks(d.tasks));},[]); return <main><h1>Team Tasks</h1><ul>{tasks.map(t=><li key={t.id}>{t.title} — {t.status}</li>)}</ul></main>}
