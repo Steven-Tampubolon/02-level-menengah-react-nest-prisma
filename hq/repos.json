@@ -1,0 +1,1 @@
+{"test_cmd":"npm run build && npm run start:dev"}

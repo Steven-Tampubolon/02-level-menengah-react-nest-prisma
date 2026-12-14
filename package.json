@@ -1,1 +1,1 @@
-{"private":true,"workspaces":["client","server"],"scripts":{"dev":"concurrently -k \"npm:dev:server\" \"npm:dev:client\""},"devDependencies":{"concurrently":"^9.1.0"}}
+{"private":true,"workspaces":["client","server"],"scripts":{"dev":"concurrently -k \"npm:dev:server\" \"npm:dev:client\"","build":"npm run -w server build","start:dev":"npm run -w server start:dev","test":"npm run build"},"devDependencies":{"concurrently":"^9.1.0"}}
